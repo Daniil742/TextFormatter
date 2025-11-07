@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextFormatter.Builder", "src\TextFormatter.Builder\TextFormatter.Builder.csproj", "{A07228DD-4AD7-4892-935B-7D53F72EED7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A07228DD-4AD7-4892-935B-7D53F72EED7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A07228DD-4AD7-4892-935B-7D53F72EED7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A07228DD-4AD7-4892-935B-7D53F72EED7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A07228DD-4AD7-4892-935B-7D53F72EED7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6EDAB309-1E55-40EF-A0C3-68236C717D65}
+	EndGlobalSection
+EndGlobal
